@@ -2,13 +2,13 @@
   {
     "name": "0 WioSinema",
     "internalName": "WioSinema",
-    "version": 100,
+    "version": 101,
     "description": "WioSinema - Türkçe film ve dizi sağlayıcıları tek katalogda. Seçili kaynaklar ve alternatif eşleşmeler taranır.",
     "authors": [
       "Wiojelt"
     ],
     "repositoryUrl": "https://github.com/Wiojelt/WioSinema",
-    "url": "https://raw.githubusercontent.com/Wiojelt/WioSinema/main/WioSinema.cs3?v=e236b842aa64",
+    "url": "https://raw.githubusercontent.com/Wiojelt/WioSinema/main/WioSinema.cs3?v=7080f7f73836",
     "iconUrl": "https://raw.githubusercontent.com/Wiojelt/WioSinema/main/assets/logo.png",
     "tvTypes": [
       "Movie",
@@ -16,11 +16,11 @@
       "Anime"
     ],
     "language": "tr",
-    "status": 1,
-    "fileSize": 2433516,
-    "fileHash": "sha256-e236b842aa6429188daaeb5f14d9410086417782acf6d1a55b9c5f8f6aec7f8b",
+    "status": 3,
+    "fileSize": 2437650,
+    "fileHash": "sha256-7080f7f73836908bb99faf28652c24d180bab499aebe71c332ed0f3b190f0176",
     "apiVersion": 1,
-    "hash": "e236b842aa6429188daaeb5f14d9410086417782acf6d1a55b9c5f8f6aec7f8b"
+    "hash": "7080f7f73836908bb99faf28652c24d180bab499aebe71c332ed0f3b190f0176"
   },
   {
     "url": "https://raw.githubusercontent.com/Wiojelt/WioSinema/main/TurkishCineStream.cs3?v=8490832e53db",
