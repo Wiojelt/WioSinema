@@ -2,7 +2,7 @@
   {
     "name": "0 WioSinema",
     "internalName": "WioSinema",
-    "version": 102,
+    "version": 103,
     "description": "WioSinema - Türkçe film ve dizi sağlayıcıları tek katalogda. Seçili kaynaklar ve alternatif eşleşmeler taranır.",
     "authors": [
       "Wiojelt"
@@ -17,10 +17,10 @@
     ],
     "language": "tr",
     "status": 3,
-    "fileSize": 2437620,
-    "fileHash": "sha256-8557b300e3047a5412d959b2a42e63ba13e1e2a281b493524c1a8445edf0abc4",
+    "fileSize": 2444628,
+    "fileHash": "sha256-408dc4964284f0f4b20b78e56d280d50a3f5a985a35b57e7ee19c74ead1c8beb",
     "apiVersion": 1,
-    "hash": "8557b300e3047a5412d959b2a42e63ba13e1e2a281b493524c1a8445edf0abc4"
+    "hash": "408dc4964284f0f4b20b78e56d280d50a3f5a985a35b57e7ee19c74ead1c8beb"
   },
   {
     "url": "https://raw.githubusercontent.com/Wiojelt/WioSinema/main/TurkishCineStream.cs3?v=8490832e53db",
@@ -864,7 +864,7 @@
   {
     "name": "Deokwave",
     "internalName": "Deokwave",
-    "version": 13,
+    "version": 14,
     "description": "Deokwave · 4K Ultra HD anime sağlayıcısı",
     "authors": [
       "Wiojelt"
@@ -879,15 +879,15 @@
     ],
     "language": "tr",
     "status": 3,
-    "fileSize": 132083,
-    "fileHash": "sha256-6accd78413312f8fea00180b34296a2ecb0a8072e57ffe351a932cfae09840d6",
+    "fileSize": 137573,
+    "fileHash": "sha256-60b7bd94d2066cabd19e93212854b7e6e6b8c25236051eea0445ee9c35d49402",
     "apiVersion": 1,
-    "hash": "6accd78413312f8fea00180b34296a2ecb0a8072e57ffe351a932cfae09840d6"
+    "hash": "60b7bd94d2066cabd19e93212854b7e6e6b8c25236051eea0445ee9c35d49402"
   },
   {
     "name": "TRanimaci",
     "internalName": "TRanimaci",
-    "version": 10,
+    "version": 11,
     "description": "TRanimaci · Anime sağlayıcısı",
     "authors": [
       "Wiojelt"
@@ -903,10 +903,10 @@
     ],
     "language": "tr",
     "status": 3,
-    "fileSize": 111632,
-    "fileHash": "sha256-985875e131fce17cfd0ad0904dd1265ba5d4f8cae6b99bba13e480de503c05cf",
+    "fileSize": 123144,
+    "fileHash": "sha256-bf0cf14be4b83762c2b3226f2ba19fc6ec823d5a4af0fc6c1cfad83b669a1541",
     "apiVersion": 1,
-    "hash": "985875e131fce17cfd0ad0904dd1265ba5d4f8cae6b99bba13e480de503c05cf"
+    "hash": "bf0cf14be4b83762c2b3226f2ba19fc6ec823d5a4af0fc6c1cfad83b669a1541"
   },
   {
     "name": "WebDramaTurkey",
