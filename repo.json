@@ -3,11 +3,11 @@
   "description": "CloudStream için TMDB v3 destekli birleşik Türkçe sinema ve dizi eklentisi.",
   "manifestVersion": 2,
   "pluginLists": [
-    "https://raw.githubusercontent.com/Wiojelt/WioSinema/main/plugins.json?t=1796845428"
+    "https://raw.githubusercontent.com/Wiojelt/WioSinema/main/plugins.json?t=1796845502"
   ],
   "iconUrl": "https://raw.githubusercontent.com/Wiojelt/WioSinema/main/assets/logo-20261004.png?rev=2",
-  "lastUpdated": 1796845428,
+  "lastUpdated": 1796845502,
   "version": 3,
   "pluginCount": 43,
-  "timestamp": 1796845428
+  "timestamp": 1796845502
 }
